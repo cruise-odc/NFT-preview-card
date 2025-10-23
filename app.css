@@ -1,0 +1,70 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+
+html {
+    background-color: rgb(10, 7, 41);
+}
+
+
+.container {
+    width: 300px;
+    height: 600px;
+    color: white;
+    background-color: rgb(14, 10, 66);
+    border-radius: 10px;
+    padding-left: 30px;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    padding-right: 70px;
+    margin: auto;
+    margin-top: 40px;
+    box-shadow: 0px 3px 10px black;
+}
+.price-tag, .timer, .creator {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+.price {
+    font-size: 1.2em;
+    font-weight: bold;
+}
+.timer-text {
+    color: #a3bffa;
+    font-size: 0.9em;
+    /* padding-left: 100px; */
+}
+.creator {
+    align-items: center;
+    border-top: 0.5px solid grey;
+}
+.profile {
+    width: 30px;
+    height: 30px;
+    margin-right: 10px;
+    padding-top: 20px;
+}
+.creator-text1 {
+    font-size: 0.9em;
+    color: #a3bffa;
+    padding-top: 20px;
+}
+.creator-text2 {
+    color: whitesmoke;
+}
+.head-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-bottom: 30px;
+}
+.image {
+    width: 350px;
+    height: auto;
+    padding-top: 20px;
+    padding-bottom: 10px;
+    border-radius: 10%;
+}
